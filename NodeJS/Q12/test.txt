@@ -1,0 +1,2 @@
+Hello Node JS!!
+Do 3 dependent tasks using fs module with chained promises
